@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Firebase To-Do App with Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Seiya vendiya velaigal 🔐</h1>
+
+  <!-- 🔐 Auth Section -->
+  <div id="authSection">
+    <input type="email" id="email" placeholder="Enter your email">
+    <input type="password" id="password" placeholder="Enter your password">
+    <br>
+    <button onclick="signUp()">Sign Up</button>
+    <button onclick="login()">Login</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <!-- ✅ User Logged In Section -->
+  <div id="userSection" style="display: none;">
+    <h3 id="welcomeMsg"></h3>
+    <input type="text" id="taskInput" placeholder="Enter your task" />
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+    <button onclick="logout()">Logout and Switch User</button>
+  </div>
+
+ 
+  <!-- 🔗 Firebase SDKs -->
+ <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+
+  <!-- ⚙️ JS Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
+
